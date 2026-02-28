@@ -1,16 +1,12 @@
-import type { Metadata } from "next";
-import "./globals.css";
+import type { Metadata } from "next"
+import "./globals.css"
 
 export const metadata: Metadata = {
-  title: "Henry — Professional Invoice Management",
-  description: "Create professional invoices in seconds. Send, track, and get paid faster.",
-};
+  title: "Henry Helpdesk — Support That Doesn't Cost a Fortune",
+  description: "Customer support ticketing software for growing teams. Starting at $0/mo.",
+}
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
       <head>
@@ -19,9 +15,7 @@ export default function RootLayout({
           .font-mono, code, pre { font-family: ui-monospace, 'SF Mono', 'Cascadia Code', monospace; }
         `}</style>
       </head>
-      <body className="antialiased">
-        {children}
-      </body>
+      <body className="antialiased">{children}</body>
     </html>
-  );
+  )
 }
